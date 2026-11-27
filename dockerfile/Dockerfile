@@ -1,5 +1,5 @@
 # Imagen base solo con el runtime de Java (más liviana y con menos CVEs que el JDK)
-FROM eclipse-temurin:17-jre
+FROM eclipse-temurin:21-jre
 
 # Crear un usuario sin privilegios para no ejecutar la app como root
 RUN groupadd --system app && useradd --system --gid app --no-create-home app
