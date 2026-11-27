@@ -5,7 +5,20 @@
 
 version: 2
 updates:
+  # Mantiene actualizadas las acciones (incluidos los SHA fijados)
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # Dependencias de Maven (pom.xml)
   - package-ecosystem: "maven"
-    directory: "/" # Location of package manifests
+    directory: "/"
+    schedule:
+      interval: "weekly"
+
+  # Imagen base del Dockerfile
+  - package-ecosystem: "docker"
+    directory: "/dockerfile"
     schedule:
       interval: "weekly"
